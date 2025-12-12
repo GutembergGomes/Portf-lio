@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Gutemberg Gomes, Desenvolvedor Front-end especializado em criar experiências digitais intuitivas e performáticas.">
+    <meta name="keywords" content="Desenvolvedor Web, Front-end, HTML, CSS, JavaScript, React, Portfolio">
+    <meta name="author" content="Gutemberg Gomes">
+    
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gutemberg Gomes | Desenvolvedor Front-end">
+    <meta property="og:description" content="Confira meu portfólio e projetos de desenvolvimento web.">
+    <meta property="og:image" content="./img/eu.jpg">
+
+    <title>Gutemberg Gomes | Desenvolvedor Front-end</title>
+    <link rel="stylesheet" href="./styles.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="./script.js?v=3" defer></script>
+</head>
+<body>
+    <div class="background-animation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <nav class="navegacao">
+        <div class="logo">
+            <a href="#Inicio">&lt;G/G&gt;</a>
+        </div>
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="menu">
+            <li><a href="#Inicio" class="menu-link">Início</a></li>
+            <li><a href="#Sobre" class="menu-link">Sobre</a></li>
+            <li><a href="#Habilidades" class="menu-link">Habilidades</a></li>
+            <li><a href="#Projetos" class="menu-link">Projetos</a></li>
+            <li><a href="#Contatos" class="menu-link">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="Inicio" class="cabecalho">
+            <div class="conteudo-cabecalho scroll-anime">
+                <div class="foto-container">
+                    <img src="./img/eu.jpg" alt="Foto de perfil de Gutemberg Gomes" class="foto-perfil">
+                </div>
+                <h1>Gutemberg Gomes</h1>
+                <p class="cargo">Desenvolvedor <span class="typing-text"></span></p>
+                <div class="redes-sociais">
+                    <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/gutemberggomes12/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="gutemberggg10@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <a href="#Projetos" class="cta-button">Ver Projetos</a>
+                
+                <div class="scroll-indicator">
+                    <a href="#Sobre"><span></span>Scroll</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="Sobre" class="sobre">
+            <h2 class="titulo-secao scroll-anime">Sobre Mim</h2>
+            <div class="sobre-container scroll-anime">
+                <div class="sobre-texto">
+                    <p>Olá! Meu nome é <strong>Gutemberg Gomes</strong>, tenho 28 anos e sou apaixonado por tecnologia. Moro em Santa Helena de Goias , Goias .</p>
+                    <p>Atualmente curso <strong>Análise e Desenvolvimento de Sistemas</strong> na UEG. Meu foco é criar experiências digitais intuitivas, performáticas e visualmente atraentes.</p>
+                    <p>Além do código, sou entusiasta de exercícios físicos , Estou sempre em busca de novos desafios e aprendizados no mundo do desenvolvimento web.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Habilidades" class="habilidades">
+            <h2 class="titulo-secao scroll-anime">Minhas Habilidades</h2>
+            <div class="skills-grid scroll-anime">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>React</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsividade</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="Projetos" class="projetos">
+            <h2 class="titulo-secao scroll-anime">Projetos Recentes</h2>
+            <div class="projetos-grid">
+                <!-- Projeto 1: Sistema de Controle de Faltas -->
+                <div class="projeto-card scroll-anime">
+                    <div class="projeto-img-wrapper">
+                        <img src="./img/controle-faltas.png" alt="Sistema de Controle de Faltas" class="projeto-imagem">
+                        <div class="projeto-overlay">
+                            <button class="btn-projeto btn-detalhes" 
+                                data-titulo="Sistema de Controle de Faltas"
+                                data-img="./img/controle-faltas.png"
+                                data-desc="Este sistema foi desenvolvido para otimizar a gestão de recursos humanos em ambientes corporativos. Ele permite o acompanhamento em tempo real de faltas, presenças e atestados médicos. Funcionalidades principais incluem: dashboard interativo com gráficos de pizza e linhas, filtros por período e setor, e relatórios exportáveis. A interface foi projetada com foco em usabilidade (UX) e modo escuro para reduzir o cansaço visual."
+                                data-techs="React, Chart.js, Styled Components">
+                                <i class="fas fa-eye"></i> Ver Detalhes
+                            </button>
+                            <a href="#" class="btn-projeto"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Sistema de Controle de Faltas</h3>
+                        <p>Dashboard administrativo para gestão de presenças, faltas e atestados, com gráficos interativos e indicadores de desempenho (KPIs) em tempo real.</p>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Dashboard</span>
+                            <span>Analytics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 2: FinanceControl Pro 2.0 -->
+                <div class="projeto-card scroll-anime">
+                    <div class="projeto-img-wrapper">
+                        <img src="./img/finance-control.png" alt="FinanceControl Pro 2.0" class="projeto-imagem">
+                        <div class="projeto-overlay">
+                            <button class="btn-projeto btn-detalhes"
+                                data-titulo="FinanceControl Pro 2.0"
+                                data-img="./img/finance-control.png"
+                                data-desc="Uma solução completa para gestão financeira pessoal. O FinanceControl Pro 2.0 ajuda usuários a tomarem decisões inteligentes com seu dinheiro. O dashboard apresenta saldo atual, receitas vs despesas, metas de economia progressivas e categorização automática de gastos. Desenvolvido com TypeScript para garantir robustez e segurança nos dados."
+                                data-techs="TypeScript, React, Recharts">
+                                <i class="fas fa-eye"></i> Ver Detalhes
+                            </button>
+                            <a href="#" class="btn-projeto"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3>FinanceControl Pro 2.0</h3>
+                        <p>Plataforma completa de gestão financeira pessoal com controle de fluxo de caixa, orçamentos, metas de economia e visualização gráfica de despesas.</p>
+                        <div class="tech-tags">
+                            <span>Fintech</span>
+                            <span>TypeScript</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3: Sistema de Checklist -->
+                <div class="projeto-card scroll-anime">
+                    <div class="projeto-img-wrapper">
+                        <img src="./img/sistema-checklist.png" alt="Sistema de Checklist" class="projeto-imagem">
+                        <div class="projeto-overlay">
+                            <button class="btn-projeto btn-detalhes"
+                                data-titulo="Sistema de Checklist"
+                                data-img="./img/sistema-checklist.png"
+                                data-desc="Aplicação web para padronização de inspeções de segurança e manutenção. Ideal para frotas e equipamentos industriais. O sistema permite criar checklists personalizados, acompanhar o status de cada item (conforme/não conforme) e gerar histórico de auditoria. A interface limpa facilita o uso em tablets e dispositivos móveis no campo."
+                                data-techs="React, Context API, CSS Modules">
+                                <i class="fas fa-eye"></i> Ver Detalhes
+                            </button>
+                            <a href="#" class="btn-projeto"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3>Sistema de Checklist</h3>
+                        <p>Aplicação para gerenciamento de inspeções veiculares e manutenção de equipamentos, com monitoramento de status em tempo real e histórico detalhado.</p>
+                        <div class="tech-tags">
+                            <span>Web App</span>
+                            <span>Gestão</span>
+                            <span>Sistemas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 4: FitTracker Pro (Em Andamento) -->
+                <div class="projeto-card scroll-anime">
+                    <div class="projeto-img-wrapper">
+                        <span class="badge-status">Em Desenvolvimento</span>
+                        <img src="./img/fittracker-pro.png" alt="FitTracker Pro" class="projeto-imagem">
+                        <div class="projeto-overlay">
+                            <button class="btn-projeto btn-detalhes"
+                                data-titulo="FitTracker Pro"
+                                data-img="./img/fittracker-pro.png"
+                                data-desc="Aplicativo mobile completo para entusiastas de fitness. O FitTracker Pro permite criar planos de treino personalizados, registrar séries e cargas, e monitorar a dieta diária com contagem de macronutrientes. O app inclui gráficos de progresso corporal e integração com wearables. Atualmente em fase de testes beta."
+                                data-techs="React Native, Expo, Firebase">
+                                <i class="fas fa-eye"></i> Ver Detalhes
+                            </button>
+                            <a href="#" class="btn-projeto"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3>FitTracker Pro</h3>
+                        <p>Aplicativo móvel para gerenciamento de treinos de musculação e controle de dieta, com foco em gamificação e análise de progresso.</p>
+                        <div class="tech-tags">
+                            <span>Mobile</span>
+                            <span>React Native</span>
+                            <span>Saúde</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Contatos" class="contatos">
+            <h2 class="titulo-secao scroll-anime">Vamos Conversar?</h2>
+            <div class="contato-container scroll-anime">
+                <div class="contato-info">
+                    <div class="item-contato">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Santa Helena De Goias , Goias</p>
+                        </div>
+                    </div>
+                    <div class="item-contato">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>gutemberggg10@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="item-contato">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>(64) 99643-5078</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contatos-form" id="form-contato">
+                    <div class="grupo-form">
+                        <input type="text" placeholder="Seu Nome" class="campo-form" id="nome" required>
+                    </div>
+                    <div class="grupo-form">
+                        <input type="email" placeholder="Seu Email" class="campo-form" id="email" required>
+                    </div>
+                    <div class="grupo-form">
+                        <textarea class="text-form" placeholder="Sua Mensagem" id="mensagem" required></textarea>
+                    </div>
+                    <button type="submit" class="botao-form">
+                        Enviar Mensagem <i class="fab fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-content">
+            <p>&copy; <span id="ano-atual">2024</span> Gutemberg Gomes. Desenvolvido com <i class="fas fa-heart"></i> e café.</p>
+            <div class="rodape-social">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+    
+    <a href="#" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    <div id="projeto-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Projeto Preview">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-titulo">Título do Projeto</h2>
+                    <div class="modal-techs" id="modal-techs">
+                        <!-- Tags serão inseridas aqui -->
+                    </div>
+                    <p id="modal-desc">Descrição do projeto...</p>
+                    <div class="modal-buttons">
+                        <a href="#" class="cta-button" id="modal-repo-link"><i class="fab fa-github"></i> Ver Código</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
